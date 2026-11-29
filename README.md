@@ -153,6 +153,7 @@ A list of free and open source forensics analysis tools and other resources.
 
 #### NTFS/MFT Processing
 
+- [FileCat](https://github.com/benny-cz/FileCat) - GUI for inspecting NTFS file-system records and USN journals, with read-only deleted-file recovery scans on supported drives and disk images.
 - [MFT-Parsers](http://az4n6.blogspot.com/2015/09/whos-your-master-mft-parsers-reviewed.html) - Comparison of MFT-Parsers
 - [MFTExtractor](https://github.com/aarsakian/MFTExtractor) - MFT-Parser
 - [NTFS journal parser](http://strozfriedberg.github.io/ntfs-linker/)
