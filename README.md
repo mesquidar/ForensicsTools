@@ -327,6 +327,7 @@ A list of free and open source forensics analysis tools and other resources.
 - [Digital Forensic Challenge Images](https://www.ashemery.com/dfir.html) - Two DFIR challenges with images
 - [Digital Forensics Tool Testing Images](http://dftt.sourceforge.net)
 - [FAU Open Research Challenge Digital Forensics](https://openresearchchallenge.org/digitalForensics/appliedforensiccomputinggroup)
+- [Kestrel Analytics Practice Images](https://venemalabs.com/training/practice-data/kestrel-cryptominer/) - Synthetic two-host Linux intrusion (exposed Docker API, cryptominer, lateral movement) as E01 and raw images, with questions and answer key
 - [The CFReDS Project](https://www.cfreds.nist.gov)
   - [Hacking Case (4.5 GB NTFS Image)](https://www.cfreds.nist.gov/Hacking_Case.html)
 
