@@ -254,6 +254,7 @@ A list of free and open source forensics analysis tools and other resources.
 - [ExifTool](https://exiftool.org/) by Phil Harvey
 - [Exiv2](https://www.exiv2.org) - Exiv2 is a Cross-platform C++ library and a command line utility to manage image metadata
 - [FOCA](https://github.com/ElevenPaths/FOCA) - FOCA is a tool used mainly to find metadata and hidden information in the documents
+- [metadata-inspector](https://github.com/0xDrummer/metadata-inspector) - MIT-licensed TypeScript CLI and browser-local parser for inspecting EXIF, GPS, XMP, IPTC, PNG prompt chunks, and C2PA container markers in JPEG, PNG, and WebP files without uploads ([live browser tool](https://remove.dog/tools/metadata-inspector)).
 
 ### Document Analysis
 
