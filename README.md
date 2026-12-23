@@ -260,6 +260,7 @@ A list of free and open source forensics analysis tools and other resources.
 - [oletools](https://github.com/decalage2/oletools) - Python tools to analyze Microsoft OLE2 files and Office documents, mainly for malware analysis and incident response.
 - [oledump](https://blog.didierstevens.com/programs/oledump-py/) - Program to analyze OLE files (Compound File Binary Format), including the streams and VBA macros of Office documents.
 - [MaldocTrace](https://github.com/debugactiveprocess/MaldocTrace) - Static analyzer and safe VBA emulator for malicious Office documents that reports deobfuscated commands, dropped files, embedded objects and IOCs without running Office.
+- [PDF Redaction Leak Checker & Office Fidelity Suite](https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark) - MIT-licensed 25-fixture diagnostic corpus, CLI auditor, and [zero-upload browser tool](https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/) for detecting fake black-box PDF redaction leaks, exposed Info/XMP metadata, and incremental save history locally.
 
 ### Website Forensics
 
