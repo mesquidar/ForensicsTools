@@ -141,6 +141,7 @@ A list of free and open source forensics analysis tools and other resources.
 - [NetworkMiner](https://www.netresec.com/?page=Networkminer)
 - [Xplico](https://www.xplico.org/)
 - :star:[WireShark](https://www.wireshark.org/)
+- [PcapDecoder](https://pcapdecoder.com/online-pcap-analyzer/) - Free browser-based PCAP/PCAPNG analyzer that parses captures locally without uploading them. Useful for quick network traffic review, protocol inspection, and incident investigation.
 
 ### Windows Artifacts
 
