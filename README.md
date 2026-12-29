@@ -191,6 +191,7 @@ A list of free and open source forensics analysis tools and other resources.
 - [MEAT](https://github.com/jfarley248/MEAT) - Perform different kinds of acquisitions on iOS devices
 - [MobSF](https://github.com/MobSF/Mobile-Security-Framework-MobSF) - is an automated, all-in-one mobile application (Android/iOS/Windows) pen-testing, malware analysis and security assessment framework capable of performing static and dynamic analysis.
 - [OpenBackupExtractor](https://github.com/vgmoose/OpenBackupExtractor) - is an app for extracting data from iPhone and iPad backups.
+- [Vermanent](https://github.com/Leonardo-Corsini/Vermanent) - Local open-source tool that combines speech-to-text and word embeddings to search for clues across voice messages from smartphone forensic copies.
 
 
 ### Docker Forensics
