@@ -269,6 +269,7 @@ A list of free and open source forensics analysis tools and other resources.
 - [Freezing Internet Tool](https://github.com/fit-project/fit) - Python 3 application for forensic acquisition of online content, including web pages, emails, and social media.
 - [ScanMalware](https://scanmalware.com) - Scan websites for malicious behaviours and fingerprint JavaScripts.
 - [WebForensicPage](https://github.com/fabiocarlettiryuw/WebForensicPage) - Python tool for forensic capture of web pages, with WARC, screenshot, multiple hashes, RFC 3161 timestamps and chain of custody.
+- [Sumlator](https://sumlator.com/explorer) - Free zero-login passive website forensics and infrastructure search platform covering 6.6M+ crawled websites, raw HTML/HTTP headers, DNS/TLS/SPF/DMARC posture, reverse IP/ASN pivots, and a 126.1M-domain Common Crawl backlink graph, with an open-source MIT CLI ([sumlator-cli](https://github.com/sumlator/sumlator-cli)) and 20-tool MCP server ([sumlator-mcp](https://github.com/sumlator/sumlator-mcp)).
 
 ## Learn forensics
 
