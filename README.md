@@ -267,6 +267,7 @@ A list of free and open source forensics analysis tools and other resources.
 ### Website Forensics
 
 - [Freezing Internet Tool](https://github.com/fit-project/fit) - Python 3 application for forensic acquisition of online content, including web pages, emails, and social media.
+- [Scanify](https://scanify.to/url-scanner) - Check a link for phishing and malware, with its redirect chain, domain age, TLS certificate and a screenshot of the page.
 - [ScanMalware](https://scanmalware.com) - Scan websites for malicious behaviours and fingerprint JavaScripts.
 - [WebForensicPage](https://github.com/fabiocarlettiryuw/WebForensicPage) - Python tool for forensic capture of web pages, with WARC, screenshot, multiple hashes, RFC 3161 timestamps and chain of custody.
 
